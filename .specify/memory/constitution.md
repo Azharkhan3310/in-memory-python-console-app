@@ -1,55 +1,90 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT:
+Version change: N/A → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: All principles and governance sections
+Removed sections: N/A
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated
+- .specify/templates/spec-template.md ✅ updated
+- .specify/templates/tasks-template.md ✅ updated
+- .specify/templates/commands/*.md ⚠ pending
+Follow-up TODOs: None
+-->
+
+# Evolution of Todo Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development (MANDATORY)
+No agent may write code without approved specs and tasks. All work must follow: Constitution → Specs → Plan → Tasks → Implement. This ensures traceability, quality, and alignment with business requirements.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Agent Behavior Rules
+No manual coding by humans, no feature invention, no deviation from approved specifications. Refinement must occur at spec level, not code level. This maintains consistency and prevents scope creep.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Phase Governance
+Each phase is strictly scoped by its specification. Future-phase features must never leak into earlier phases. Architecture may evolve only through updated specs and plans. This ensures controlled, predictable development.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Technology Constraints
+Python for backend, Next.js for frontend (later phases), FastAPI, SQLModel, Neon DB, OpenAI Agents SDK, MCP, Docker, Kubernetes, Kafka, Dapr (later phases). This ensures consistent technology stack across the project.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Quality Principles
+Clean architecture, stateless services where required, clear separation of concerns, cloud-native readiness. This ensures maintainable, scalable, and robust software systems.
 
-### [PRINCIPLE_6_NAME]
+### VI. Implementation Discipline
+All changes must be small, testable, and reference code precisely. No unrelated edits allowed. This ensures quality, reviewability, and reduces risk of introducing bugs.
 
+## Technology Stack Requirements
 
-[PRINCIPLE__DESCRIPTION]
+### Backend Technologies
+- Python as primary backend language
+- FastAPI for web framework and API development
+- SQLModel for database modeling and ORM
+- Neon DB for cloud-native PostgreSQL database
+- OpenAI Agents SDK for AI integration capabilities
+- Model Context Protocol (MCP) for tool integration
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Infrastructure & Deployment
+- Docker for containerization
+- Kubernetes for orchestration (later phases)
+- Kafka for event streaming (later phases)
+- Dapr for distributed application runtime (later phases)
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Frontend Technologies
+- Next.js for frontend development (later phases)
+- React-based component architecture
+- TypeScript for type safety
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Specification Process
+1. All features must begin with a detailed specification document
+2. Specifications must include acceptance criteria, constraints, and test scenarios
+3. Specifications require approval before implementation begins
+4. Changes to specifications require formal amendment process
+
+### Task Management
+1. Implementation must follow detailed task lists derived from specifications
+2. Tasks must be testable, verifiable, and traceable to specifications
+3. No implementation without corresponding approved tasks
+4. Task completion requires verification against specification criteria
+
+### Quality Assurance
+1. All code must pass automated testing before merging
+2. Code reviews must verify compliance with constitution principles
+3. Performance and security requirements must be validated
+4. Documentation must be updated with each change
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution acts as the supreme governing document for all agents working on the Evolution of Todo project. It remains stable across all phases and supersedes all other development practices.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Amendments to this constitution require:
+1. Formal proposal with rationale and impact analysis
+2. Approval from project governance committee
+3. Update of all dependent templates and documentation
+4. Communication to all team members and agents
+
+All agents must verify compliance with constitution principles during development. Any deviation must be documented and approved through the amendment process.
+
+**Version**: 1.0.0 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-02
